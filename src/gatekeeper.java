@@ -10,6 +10,7 @@ public class gatekeeper {
         int securityCode;
         int clearanceLevel;
 
+
         // --- 2. BOOLEAN PRE-CHECKS (Chapter 3.10) ---
 
         boolean isValidAge;
