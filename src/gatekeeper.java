@@ -6,22 +6,28 @@ public class gatekeeper {
 
         // --- 1. INPUTS ---
 
-
-
-
-
-
-
-
+        int age;
+        int securityCode;
+        int clearanceLevel;
 
         // --- 2. BOOLEAN PRE-CHECKS (Chapter 3.10) ---
 
-        // Rule: Age must be between 18 and 65 inclusive
+        boolean isValidAge;
+        boolean isValidCode;
+        boolean isBlocked;
 
+        // Rule: Age must be between 18 and 65 inclusive
+        if(age >= 18 && age <= 65){
+            isValidAge = true;
+        }else isValidAge = false;
 
         // Rule: (Divisible by 5 OR 7) AND (NOT divisible by 10)
         // We use parentheses to ensure the OR happens before the AND
-
+        if(securityCode % 10 == 0){
+            isValidCode = false;
+        } else if (securityCode % 5 == 0 || securityCode % 7 == 0) {
+            isValidCode = true;
+        }else isValidCode = false;
 
         // Rule: Level must be 1, 2, or 3. If not, they are blocked.
 
