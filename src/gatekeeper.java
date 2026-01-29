@@ -31,19 +31,22 @@ public class gatekeeper {
         }else isValidCode = false;
 
         // Rule: Level must be 1, 2, or 3. If not, they are blocked.
-
+        if (clearanceLevel == 1 || clearanceLevel == 2 || clearanceLevel == 3){
+            isBlocked = false;
+        } else isBlocked = true;
 
         // --- 3. CONTROL FLOW DECISIONS (Chapter 3.3 & 3.13) ---
 
         // Priority 1: Check if the level is totally invalid
-
-
-
         // Priority 2: Check Age
-
-
-
         // Priority 3: Check Code
+        if(isBlocked){
+            System.out.println("ACCESS DENIED: Invalid Level");
+        } else if (!isValidAge) {
+            System.out.println("ACCESS DENIED: Age Restriction");
+        } else if (!isValidCode) {
+            System.out.println("ACCESS DENIED: Invalid Code");
+        }
 
 
         // If code is valid, we check the specific level using Switch
