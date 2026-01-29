@@ -1,7 +1,6 @@
 import java.util.Scanner;
 
 // homework turn into loop
-// put the code in a seperate method
 
 
 public class Main {
@@ -12,11 +11,21 @@ public class Main {
         System.out.println("Grading Program");
         System.out.println("provides letter grade given number grade");
 
-        System.out.println("please input number grade");
-        double numberGrade = scanner.nextDouble();
+        while(true){
 
-        System.out.println("grade is " + numberGrade);
+            System.out.println("please input number grade to exit enter -1");
+            double numberGrade = scanner.nextDouble();
+            if(numberGrade == -1){
+                System.out.println("exiting program!33");
+                break;
+            }else{
+                System.out.println("grade is " + numberGrade);
+                numberToLetter(numberGrade);
+            }
+        }
+    }
 
+    public static void numberToLetter(double numberGrade){
         if(numberGrade >= 90){
             System.out.println("you get an A");
         } else if (numberGrade >= 80) {
@@ -32,3 +41,4 @@ public class Main {
         }
     }
 }
+
