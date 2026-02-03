@@ -16,7 +16,7 @@ public class Main {
             System.out.println("please input number grade to exit enter -1");
             double numberGrade = scanner.nextDouble();
             if(numberGrade == -1){
-                System.out.println("exiting program!");
+                System.out.println("exiting program");
                 break;
             }else{
                 System.out.println("grade is " + numberGrade);
